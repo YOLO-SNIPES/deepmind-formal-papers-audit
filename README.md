@@ -9,6 +9,12 @@ Independent audit of DeepMind's Formal Papers release (December 2026), prepared 
 - `verification-15-papers.md` — Lean statement verification of 15 papers: 6 match, 9 mismatch. In the nine, the Lean formalization faithfully encodes the paper's literal statement, then proves it false — a counterexample — alongside a repaired theorem that is a different statement. Not translation errors.
 - `deepmind-removed-papers-why.md` — hypothesis test of why the 2,905 papers were removed: license cleanup contradicted, topic skew supported, deliberate purge contradicted, refuted-flag enrichment supported, author targeting contradicted. Ends with a prediction, labeled as prediction, not fact.
 
+## Related repositories and organizations
+
+Audited source: [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers) and its period repositories (`formal-papers-2024`, `formal-papers-2025`, and the rest), @google-deepmind.
+
+Built on: [Lean 4](https://github.com/leanprover/lean4) (@leanprover), [Mathlib](https://github.com/leanprover-community/mathlib4) (@leanprover-community), [TauCeti](https://github.com/TauCetiProject/TauCeti), [cslib](https://github.com/leanprover/cslib).
+
 ## Key numbers
 
 - Launch: 27,324 papers (repos' own first commits). Dec 8 baseline: 25,024. Now: 25,017.
